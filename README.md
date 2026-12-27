@@ -41,7 +41,7 @@ me.after_hours(next_good_idea)  # -> "nights, weekends, whatever it takes"
 <p>
   <a href="https://linkedin.com/in/abdullah-abdelrazek"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://3bodymo.medium.com"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://twitter.com/3bodymo_"><img src="https://img.shields.io/badge/@3bodymo__-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://x.com/3bodymo_"><img src="https://img.shields.io/badge/@3bodymo__-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://klao.eu"><img src="https://img.shields.io/badge/klao.eu-1f6feb?style=flat-square&logo=googlechrome&logoColor=white" alt="KLAO" /></a>
   <a href="https://gradian.dev"><img src="https://img.shields.io/badge/gradian.dev-6e40c9?style=flat-square&logo=python&logoColor=white" alt="Gradian" /></a>
 </p>
